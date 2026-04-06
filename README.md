@@ -29,8 +29,8 @@ DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql',
         'NAME': 'backend_db',
-        'USER': 'postgres',
-        'PASSWORD': 'password',
+        'USER': 'backend_ispc',
+        'PASSWORD': 'test1234',
         'HOST': 'localhost',
         'PORT': '5432',
     }
