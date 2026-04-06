@@ -6,4 +6,11 @@ from encrypted_model_fields.fields import EncryptedCharField
 
 class UserProfile(models.Model):
     user = models.OneToOneField(User, on_delete=models.CASCADE)
-    encrypted_info = EncryptedCharField(max_length=100)  # Example encrypted field
+    encrypted_info = EncryptedCharField(max_length=100)  # obligatorio
+    
+    def __str__(self):
+        return f"Perfil de {self.user.username}"
+    
+    
+    #si es obligatorio en el sginals no puede ser null
+    #fijarse en signal, ya tiene un secrets
